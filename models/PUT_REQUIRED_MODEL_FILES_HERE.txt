@@ -1,0 +1,1 @@
+Copy cnn_numpy_weights.npz and random_forest.joblib into this folder.

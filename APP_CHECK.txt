@@ -1,0 +1,3 @@
+Static check passed: app.py contains no TensorFlow import.
+requirements.txt contains no TensorFlow package.
+App is configured to launch on port 8502 using run_app.bat.
